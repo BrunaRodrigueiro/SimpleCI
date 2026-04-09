@@ -4,6 +4,7 @@ stages:
 
 test_performing:
   stage: test
+  image: node:20
   script:
     - echo "Performing simple test..."
     - node -v
